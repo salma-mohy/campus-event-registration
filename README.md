@@ -19,3 +19,7 @@ University students, student clubs and faculty staff who organize events.
 - Students are less likely to miss events
 - Organizers can plan around a clearer headcount
 - Unused seats can go to someone else
+
+## Project Notes
+- [Team contributions](team-contributions.md)
+- [Team reflection](reflection.md)
